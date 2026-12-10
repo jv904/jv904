@@ -4,13 +4,7 @@
 
 <img src="assets/titulo-missoes.svg" width="100%" alt="Missões secundárias">
 
-<a href="https://github.com/jv904/board-para-gerenciamento-de-tarefas"><img src="assets/missao-board.svg" width="100%" alt="Board de tarefas: Quadro no estilo Kanban para o terminal. Java · JDBC."></a>
-
-<a href="https://github.com/jv904/to_do_list"><img src="assets/missao-api.svg" width="100%" alt="To-Do List API: API para cadastrar, listar, atualizar e remover tarefas. Java · Spring Boot · JPA."></a>
-
-<a href="https://github.com/jv904/jv904--To-Do-List-em-Python"><img src="assets/missao-python.svg" width="100%" alt="To-Do List em Python: Lista de tarefas para desktop, com dados salvos localmente. Python · Tkinter · SQLite."></a>
-
-<a href="https://github.com/jv904/Sistema-de-Conta-Banc-ria-em-C-"><img src="assets/missao-csharp.svg" width="100%" alt="Conta bancária em C#: Depósitos e saques para praticar orientação a objetos. C#."></a>
+<a href="https://github.com/jv904/Netwatch"><img src="assets/missao-netwatch.svg" width="100%" alt="NetWatch: Monitora dispositivos, serviços, tráfego e alertas da rede. Java · Spring Boot · Angular · PostgreSQL."></a>
 
 <img src="assets/inventario.svg" width="100%" alt="Inventário de tecnologias. Linguagens: Java, TypeScript, SQL, HTML, Sass, C#, Python. Back-end: Spring Boot, Spring Security, Spring Data JPA, Spring Session, Spring Mail, Actuator, Hibernate, Bean Validation, Flyway, Caffeine, Maven. Front-end: Angular, Angular Material, RxJS, Node.js, npm, Prettier. Bancos de dados: PostgreSQL, SQLite. Testes: JUnit, MockMvc, Testcontainers, Vitest, jsdom. Ferramentas: Docker, Docker Compose, Mailpit, Git.">
 
